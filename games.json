@@ -3,7 +3,7 @@
     "id": 1,
     "name": "휴대폰",
     "description": "언제 어디서나 즐기는 모바일 게임",
-    "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/platform_phone.png",
+    "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/platform_phone.png",
     "games": [
       {
         "id": 1,
@@ -12,7 +12,7 @@
         "description": "콜 오브 듀티 시리즈의 총기전을 모바일로 옮긴 멀티플레이 FPS.",
         "developer": "티미 스튜디오 · 액티비전",
         "release": "2019년 10월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_cod_mobile.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_cod_mobile.png"
       },
       {
         "id": 2,
@@ -21,7 +21,7 @@
         "description": "100명이 한 섬에서 끝까지 살아남는 배틀로얄 슈팅 게임.",
         "developer": "크래프톤 · 텐센트",
         "release": "2018년 3월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_pubg_mobile.jpg"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_pubg_mobile.jpg"
       },
       {
         "id": 3,
@@ -30,7 +30,7 @@
         "description": "발로란트의 요원 전술전을 모바일로 옮긴 5대5 슈팅 게임.",
         "developer": "라이엇 게임즈 · 라이트스피드 스튜디오",
         "release": "2025년 8월 (중국)",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_valorant_mobile.jpg"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_valorant_mobile.jpg"
       },
       {
         "id": 4,
@@ -39,7 +39,7 @@
         "description": "별 열차를 타고 우주를 여행하는 턴제 RPG.",
         "developer": "호요버스",
         "release": "2023년 4월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_star_rail.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_star_rail.png"
       },
       {
         "id": 5,
@@ -48,7 +48,7 @@
         "description": "메이플스토리의 세계를 모바일로 옮긴 MMORPG.",
         "developer": "넥슨 · NSC",
         "release": "2016년 10월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_maplestory_m.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_maplestory_m.png"
       },
       {
         "id": 6,
@@ -57,7 +57,7 @@
         "description": "넓은 오픈 월드를 탐험하며 원소 전투를 펼치는 액션 RPG.",
         "developer": "호요버스",
         "release": "2020년 9월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_genshin.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_genshin.png"
       },
       {
         "id": 7,
@@ -66,7 +66,7 @@
         "description": "하츠네 미쿠 등 버추얼 싱어와 함께 즐기는 리듬 어드벤처 게임.",
         "developer": "세가 · 컬러풀 팔레트",
         "release": "2020년 9월 (일본)",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_project_sekai.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_project_sekai.png"
       },
       {
         "id": 8,
@@ -75,7 +75,7 @@
         "description": "걸즈 밴드 프로젝트를 바탕으로 한 모바일 리듬 게임.",
         "developer": "부시로드 · 크래프트 에그",
         "release": "2017년 3월 (일본)",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_bang_dream.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_bang_dream.png"
       },
       {
         "id": 9,
@@ -84,7 +84,7 @@
         "description": "SM엔터테인먼트 아티스트의 노래로 즐기는 모바일 리듬 게임.",
         "developer": "달콤소프트",
         "release": "2014년 8월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_superstar_smtown.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_superstar_smtown.png"
       }
     ]
   },
@@ -92,7 +92,7 @@
     "id": 2,
     "name": "컴퓨터",
     "description": "높은 사양과 정교한 조작의 PC 게임",
-    "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/platform_pc.png",
+    "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/platform_pc.png",
     "games": [
       {
         "id": 10,
@@ -101,7 +101,7 @@
         "description": "개성 있는 영웅들이 팀을 이뤄 싸우는 팀 기반 슈팅 게임.",
         "developer": "블리자드 엔터테인먼트",
         "release": "2016년 5월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_overwatch.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_overwatch.png"
       },
       {
         "id": 11,
@@ -110,7 +110,7 @@
         "description": "요원의 능력과 정밀한 사격을 조합하는 5대5 전술 슈팅 게임.",
         "developer": "라이엇 게임즈",
         "release": "2020년 6월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_valorant.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_valorant.png"
       },
       {
         "id": 12,
@@ -119,7 +119,7 @@
         "description": "배틀로얄 장르를 대중화한 생존 슈팅 게임.",
         "developer": "크래프톤",
         "release": "2017년 12월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_pubg.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_pubg.png"
       },
       {
         "id": 13,
@@ -128,7 +128,7 @@
         "description": "빠른 속도와 화려한 타격감이 특징인 던전 액션 RPG.",
         "developer": "KOG",
         "release": "2007년 12월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_elsword.jpg"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_elsword.jpg"
       },
       {
         "id": 14,
@@ -137,7 +137,7 @@
         "description": "동화 속 배경에서 달리기 대결을 펼치는 캐주얼 레이싱 게임.",
         "developer": "라온엔터테인먼트",
         "release": "2005년",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_talesrunner.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_talesrunner.png"
       },
       {
         "id": 15,
@@ -146,7 +146,7 @@
         "description": "횡스크롤 시점으로 모험을 즐기는 대표적인 온라인 RPG.",
         "developer": "위젯 · 넥슨",
         "release": "2003년 4월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_maplestory.jpg"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_maplestory.jpg"
       },
       {
         "id": 16,
@@ -155,7 +155,7 @@
         "description": "음악에 맞춰 키보드로 춤을 추는 온라인 리듬 댄스 게임.",
         "developer": "크레이지다이아몬드 · 엔씨소프트",
         "release": "2008년",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_lovebeat.jpg"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_lovebeat.jpg"
       },
       {
         "id": 17,
@@ -164,7 +164,7 @@
         "description": "150곡이 넘는 음악을 즐기는 DJMAX 시리즈의 PC 리듬 게임.",
         "developer": "로키 스튜디오 · 네오위즈",
         "release": "2020년 3월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_djmax_respect_v.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_djmax_respect_v.png"
       },
       {
         "id": 18,
@@ -173,7 +173,7 @@
         "description": "직접 만든 곡과 커뮤니티 맵으로 즐기는 무료 리듬 게임.",
         "developer": "딘 허버트(peppy)",
         "release": "2007년 9월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_osu.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_osu.png"
       }
     ]
   },
@@ -181,7 +181,7 @@
     "id": 3,
     "name": "닌텐도 스위치",
     "description": "집에서도 밖에서도 즐기는 콘솔 게임",
-    "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/platform_switch.jpg",
+    "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/platform_switch.jpg",
     "games": [
       {
         "id": 19,
@@ -190,7 +190,7 @@
         "description": "광활한 하이랄을 자유롭게 탐험하는 오픈 월드 액션 어드벤처.",
         "developer": "닌텐도",
         "release": "2017년 3월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_zelda_botw.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_zelda_botw.png"
       },
       {
         "id": 20,
@@ -199,7 +199,7 @@
         "description": "마리오와 동료들이 모험하는 턴제 RPG의 리메이크 작품.",
         "developer": "닌텐도",
         "release": "2023년 11월 (리메이크)",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_mario_rpg.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_mario_rpg.png"
       },
       {
         "id": 21,
@@ -208,7 +208,7 @@
         "description": "포켓몬을 모으고 키우며 대결하는 시리즈 RPG.",
         "developer": "게임프리크",
         "release": "1996년 2월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_pokemon.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_pokemon.png"
       },
       {
         "id": 22,
@@ -217,7 +217,7 @@
         "description": "박자에 맞춰 미니게임을 즐기는 리듬 천국 시리즈의 신작.",
         "developer": "닌텐도",
         "release": "2026년 7월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_rhythm_heaven.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_rhythm_heaven.png"
       },
       {
         "id": 23,
@@ -226,7 +226,7 @@
         "description": "달리면서 박자에 맞춰 적을 쓰러뜨리는 리듬 액션 게임.",
         "developer": "PeroPeroGames",
         "release": "2019년 6월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_muse_dash.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_muse_dash.png"
       },
       {
         "id": 24,
@@ -235,7 +235,7 @@
         "description": "박자에 맞춰 움직이고 싸우는 젤다 테마의 리듬 어드벤처.",
         "developer": "브레이스 유어셀프 게임즈",
         "release": "2019년 6월",
-        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/game_cadence_of_hyrule.png"
+        "img_src": "https://raw.githubusercontent.com/Yuna-K8/game-categories/main/images/images/game_cadence_of_hyrule.png"
       }
     ]
   }
